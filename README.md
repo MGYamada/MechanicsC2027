@@ -15,3 +15,44 @@
 11. [剛体の運動 (2)](11.md)
 12. [非慣性系での運動と見かけの力](12.md)
 13. [補足：解析力学入門](13.md)
+
+## スライド
+
+各回のスライドは [Slidev](https://sli.dev/) で作成します。原稿は `slides/`、書き出した PDF は `pdf/` にあります。
+
+| 回 | 原稿 | PDF | 状態 |
+| ---: | --- | --- | --- |
+| 1 | [slides/01.md](slides/01.md) | [pdf/01.pdf](pdf/01.pdf) | 作成済み（全30枚） |
+| 2 | [slides/02.md](slides/02.md) | [pdf/02.pdf](pdf/02.pdf) | 作成済み（全27枚） |
+| 3 | [slides/03.md](slides/03.md) | [pdf/03.pdf](pdf/03.pdf) | 作成済み（全29枚） |
+
+### 表示のしかた
+
+Node.js 22.22 以上が必要です。
+
+```bash
+npm install
+npm run dev -- slides/01.md
+```
+
+ブラウザが開き、原稿を保存するたびに表示が更新されます。ほかの回は、`01` をその回の番号に置き換えます。
+
+### PDF への書き出し
+
+```bash
+npm run export -- slides/01.md --output pdf/01.pdf
+```
+
+PDF は自動では更新されません。原稿や図を直したら、書き出し直してください。
+
+### `slides/` の構成
+
+| パス | 内容 |
+| --- | --- |
+| `01.md` など | 各回の原稿 |
+| `styles/index.css` | 全回に共通の配色・文字の大きさ |
+| `layouts/` | 表題スライドと2段組みのレイアウト |
+| `components/` | 図を描くための共通部品（矢印、数式ラベルなど） |
+| `components/lec01/`、`components/lec02/` など | 各回で使う図 |
+| `utils/` | 図の計算に使う関数（曲線、数式ラベルの寸法） |
+| `slide-bottom.vue` | フッター（回・節の名前とページ番号） |

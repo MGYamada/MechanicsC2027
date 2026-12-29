@@ -1,0 +1,19 @@
+{
+  "name": "mechanics-c-2027",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "dev": "slidev --open",
+    "build": "slidev build",
+    "export": "slidev export"
+  },
+  "dependencies": {
+    "@slidev/addon-katex": "^54.0.0",
+    "@slidev/cli": "^54.0.0",
+    "@slidev/theme-default": "^0.25.0"
+  },
+  "devDependencies": {
+    "@slidev/export": "^54.0.0",
+    "playwright-chromium": "^1.66.1"
+  }
+}
