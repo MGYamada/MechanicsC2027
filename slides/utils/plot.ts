@@ -54,3 +54,18 @@ export function arcPath(cx: number, cy: number, r: number, a0: number, a1: numbe
   }
   return d
 }
+
+/** (x1, y1) から (x2, y2) まで伸びるばね（ジグザグの折れ線）。n は山の数、amp は振れ幅、lead は両端のまっすぐな部分の長さ。 */
+export function springPath(x1: number, y1: number, x2: number, y2: number, n = 8, amp = 8, lead = 8): string {
+  const L = Math.hypot(x2 - x1, y2 - y1) || 1
+  const ux = (x2 - x1) / L
+  const uy = (y2 - y1) / L
+  const body = L - 2 * lead
+  let d = `M${x1} ${y1} L${(x1 + ux * lead).toFixed(1)} ${(y1 + uy * lead).toFixed(1)} `
+  for (let i = 0; i < 2 * n; i++) {
+    const s = lead + (body * (i + 0.5)) / (2 * n)
+    const a = i % 2 ? -amp : amp
+    d += `L${(x1 + ux * s - uy * a).toFixed(1)} ${(y1 + uy * s + ux * a).toFixed(1)} `
+  }
+  return `${d}L${(x2 - ux * lead).toFixed(1)} ${(y2 - uy * lead).toFixed(1)} L${x2} ${y2}`
+}

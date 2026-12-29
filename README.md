@@ -25,6 +25,8 @@
 | 1 | [slides/01.md](slides/01.md) | [pdf/01.pdf](pdf/01.pdf) | 作成済み（全30枚） |
 | 2 | [slides/02.md](slides/02.md) | [pdf/02.pdf](pdf/02.pdf) | 作成済み（全27枚） |
 | 3 | [slides/03.md](slides/03.md) | [pdf/03.pdf](pdf/03.pdf) | 作成済み（全29枚） |
+| 4 | [slides/04.md](slides/04.md) | [pdf/04.pdf](pdf/04.pdf) | 作成済み（全32枚） |
+| 5 | [slides/05.md](slides/05.md) | [pdf/05.pdf](pdf/05.pdf) | 作成済み（全31枚） |
 
 ### 表示のしかた
 
@@ -54,5 +56,5 @@ PDF は自動では更新されません。原稿や図を直したら、書き�
 | `layouts/` | 表題スライドと2段組みのレイアウト |
 | `components/` | 図を描くための共通部品（矢印、数式ラベルなど） |
 | `components/lec01/`、`components/lec02/` など | 各回で使う図 |
-| `utils/` | 図の計算に使う関数（曲線、数式ラベルの寸法） |
+| `utils/` | 図の計算に使う関数（曲線、数式ラベルの寸法、振動の解、位置エネルギー） |
 | `slide-bottom.vue` | フッター（回・節の名前とページ番号） |
