@@ -1,0 +1,221 @@
+/* 力学 講義スライド 共通スタイル */
+:root {
+  --slidev-theme-primary: #1d4e89;
+  --c-ink: #1f2933;   /* 本文・位置 */
+  --c-sub: #5b6672;   /* 補足 */
+  --c-pos: #1f2933;   /* 位置 */
+  --c-vel: #1668b3;   /* 速度 */
+  --c-acc: #c0392b;   /* 加速度 */
+  --c-force: #0f8a6c; /* 力 */
+  --c-aux: #8a949e;   /* 補助線 */
+  --c-hl: #d98a00;    /* 強調 */
+  --c-box-bg: #eef4fb;
+  --font-math-roman: KaTeX_Main, 'Hiragino Sans', 'Hiragino Kaku Gothic ProN', 'Noto Sans JP', 'Yu Gothic', Meiryo, sans-serif;
+}
+
+.slidev-layout {
+  color: var(--c-ink);
+  font-size: 1.25rem;
+  padding: 1.7rem 3.2rem 2.4rem;
+}
+
+.slidev-layout h1 {
+  font-size: 2rem;
+  font-weight: 700;
+  line-height: 1.35;
+  color: var(--slidev-theme-primary);
+  border-bottom: 2px solid var(--slidev-theme-primary);
+  padding-bottom: 0.3rem;
+  margin: 0 0 0.8rem;
+}
+
+/* テーマ既定の「見出し直後の段落を薄くする」指定を打ち消す */
+.slidev-layout h1 + p {
+  opacity: 1;
+  margin: 0.5rem 0;
+}
+
+.slidev-layout p {
+  margin: 0.5rem 0;
+  line-height: 1.7;
+}
+
+.slidev-layout li {
+  line-height: 1.75;
+}
+
+.slidev-layout ul,
+.slidev-layout ol {
+  margin: 0.3rem 0;
+}
+
+.slidev-layout strong {
+  color: var(--slidev-theme-primary);
+  font-weight: 700;
+}
+
+.slidev-layout .katex {
+  font-size: 1.06em;
+}
+
+.slidev-layout .katex-display {
+  margin: 0.55rem 0;
+}
+
+.slidev-layout table {
+  width: 100%;
+  font-size: 1.1rem;
+  margin: 0.5rem 0;
+}
+
+.slidev-layout th {
+  font-weight: 700;
+  background: var(--c-box-bg);
+}
+
+.slidev-layout th,
+.slidev-layout td {
+  padding: 0.35rem 0.7rem;
+  line-height: 1.55;
+}
+
+/* 表の1列目（項目名）は折り返さない */
+.slidev-layout th:first-child,
+.slidev-layout td:first-child {
+  white-space: nowrap;
+}
+
+/* 要点・定義の囲み */
+.box {
+  background: var(--c-box-bg);
+  border-left: 5px solid var(--slidev-theme-primary);
+  border-radius: 4px;
+  padding: 0.5rem 1rem;
+  margin: 0.7rem 0;
+}
+
+.box > p {
+  margin: 0.15rem 0;
+}
+
+.box .katex-display {
+  margin: 0.2rem 0;
+}
+
+/* 補足 */
+.note {
+  color: var(--c-sub);
+  font-size: 1rem;
+  margin-top: 0.6rem;
+}
+
+.note > p {
+  margin: 0.1rem 0;
+  line-height: 1.6;
+}
+
+.c-vel { color: var(--c-vel); }
+.c-acc { color: var(--c-acc); }
+.c-force { color: var(--c-force); }
+.c-hl { color: var(--c-hl); }
+
+/* 2段組みレイアウト */
+.slidev-layout.two {
+  display: flex;
+  flex-direction: column;
+}
+
+.two-body {
+  display: grid;
+  column-gap: 2rem;
+  flex: 1;
+  min-height: 0;
+}
+
+.two-right {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+}
+
+.two-right.top {
+  justify-content: flex-start;
+}
+
+/* 表題スライド */
+.slidev-layout.lec-title {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  padding-top: 1.5rem;
+}
+
+.lec-title .kicker {
+  font-size: 1.4rem;
+  font-weight: 700;
+  color: var(--c-sub);
+  letter-spacing: 0.08em;
+}
+
+.lec-title h1 {
+  font-size: 2.9rem;
+  border-bottom: 3px solid var(--slidev-theme-primary);
+  margin: 0.2rem 0 1.1rem;
+  padding-bottom: 0.5rem;
+}
+
+/* フッター */
+.lec-footer {
+  position: absolute;
+  left: 3.2rem;
+  right: 3.2rem;
+  bottom: 0.7rem;
+  display: flex;
+  justify-content: space-between;
+  font-size: 0.78rem;
+  color: var(--c-sub);
+  letter-spacing: 0.03em;
+}
+
+/* 図（SVG） */
+.fig {
+  display: block;
+  width: 100%;
+  height: auto;
+  overflow: visible;
+}
+
+.fig text {
+  font-family: var(--font-math-roman);
+  font-size: 16px;
+  fill: var(--c-ink);
+  white-space: pre;
+}
+
+.fig .mi {
+  font-family: KaTeX_Math, 'Times New Roman', serif;
+  font-style: italic;
+}
+
+.fig .mr {
+  font-family: var(--font-math-roman);
+}
+
+.fig .aux {
+  fill: none;
+  stroke: var(--c-aux);
+  stroke-width: 1.3;
+  stroke-dasharray: 5 4;
+}
+
+.fig .curve {
+  fill: none;
+  stroke: var(--c-ink);
+  stroke-width: 2.4;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+}
+
+.fig .dot {
+  fill: var(--c-ink);
+}
