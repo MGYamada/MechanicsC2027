@@ -27,6 +27,14 @@
 | 3 | [slides/03.md](slides/03.md) | [pdf/03.pdf](pdf/03.pdf) | 作成済み（全29枚） |
 | 4 | [slides/04.md](slides/04.md) | [pdf/04.pdf](pdf/04.pdf) | 作成済み（全32枚） |
 | 5 | [slides/05.md](slides/05.md) | [pdf/05.pdf](pdf/05.pdf) | 作成済み（全31枚） |
+| 6 | [slides/06.md](slides/06.md) | [pdf/06.pdf](pdf/06.pdf) | 作成済み（全28枚） |
+| 7 | [slides/07.md](slides/07.md) | [pdf/07.pdf](pdf/07.pdf) | 作成済み（全31枚） |
+| 8 | [slides/08.md](slides/08.md) | [pdf/08.pdf](pdf/08.pdf) | 作成済み（全27枚） |
+| 9 | [slides/09.md](slides/09.md) | [pdf/09.pdf](pdf/09.pdf) | 作成済み（全30枚） |
+| 10 | [slides/10.md](slides/10.md) | [pdf/10.pdf](pdf/10.pdf) | 作成済み（全29枚） |
+| 11 | [slides/11.md](slides/11.md) | [pdf/11.pdf](pdf/11.pdf) | 作成済み（全30枚） |
+| 12 | [slides/12.md](slides/12.md) | [pdf/12.pdf](pdf/12.pdf) | 作成済み（全32枚） |
+| 13 | [slides/13.md](slides/13.md) | [pdf/13.pdf](pdf/13.pdf) | 作成済み（全31枚） |
 
 ### 表示のしかた
 
