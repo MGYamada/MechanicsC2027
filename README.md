@@ -18,23 +18,25 @@
 
 ## スライド
 
-各回のスライドは [Slidev](https://sli.dev/) で作成します。原稿は `slides/`、書き出した PDF は `pdf/` にあります。
+各回のスライドは Slidev で作成します。原稿は `slides/`、書き出した PDF は `pdf/` にあります。
+
+各回の本編は100分です。まとめの後に、授業外で読める補足を収録しています。目次から各回の授業計画を開くと、本編の時間配分と補足の自習時間の目安を確認できます。
 
 | 回 | 原稿 | PDF | 状態 |
 | ---: | --- | --- | --- |
-| 1 | [slides/01.md](slides/01.md) | [pdf/01.pdf](pdf/01.pdf) | 作成済み（全30枚） |
-| 2 | [slides/02.md](slides/02.md) | [pdf/02.pdf](pdf/02.pdf) | 作成済み（全27枚） |
-| 3 | [slides/03.md](slides/03.md) | [pdf/03.pdf](pdf/03.pdf) | 作成済み（全29枚） |
-| 4 | [slides/04.md](slides/04.md) | [pdf/04.pdf](pdf/04.pdf) | 作成済み（全32枚） |
-| 5 | [slides/05.md](slides/05.md) | [pdf/05.pdf](pdf/05.pdf) | 作成済み（全31枚） |
-| 6 | [slides/06.md](slides/06.md) | [pdf/06.pdf](pdf/06.pdf) | 作成済み（全28枚） |
-| 7 | [slides/07.md](slides/07.md) | [pdf/07.pdf](pdf/07.pdf) | 作成済み（全31枚） |
-| 8 | [slides/08.md](slides/08.md) | [pdf/08.pdf](pdf/08.pdf) | 作成済み（全27枚） |
-| 9 | [slides/09.md](slides/09.md) | [pdf/09.pdf](pdf/09.pdf) | 作成済み（全30枚） |
-| 10 | [slides/10.md](slides/10.md) | [pdf/10.pdf](pdf/10.pdf) | 作成済み（全29枚） |
-| 11 | [slides/11.md](slides/11.md) | [pdf/11.pdf](pdf/11.pdf) | 作成済み（全30枚） |
-| 12 | [slides/12.md](slides/12.md) | [pdf/12.pdf](pdf/12.pdf) | 作成済み（全32枚） |
-| 13 | [slides/13.md](slides/13.md) | [pdf/13.pdf](pdf/13.pdf) | 作成済み（全31枚） |
+| 1 | [slides/01.md](slides/01.md) | [pdf/01.pdf](pdf/01.pdf) | 作成済み（全33枚、うち補足1枚） |
+| 2 | [slides/02.md](slides/02.md) | [pdf/02.pdf](pdf/02.pdf) | 作成済み（全31枚、うち補足1枚） |
+| 3 | [slides/03.md](slides/03.md) | [pdf/03.pdf](pdf/03.pdf) | 作成済み（全32枚、うち補足1枚） |
+| 4 | [slides/04.md](slides/04.md) | [pdf/04.pdf](pdf/04.pdf) | 作成済み（全37枚、うち補足2枚） |
+| 5 | [slides/05.md](slides/05.md) | [pdf/05.pdf](pdf/05.pdf) | 作成済み（全35枚、うち補足1枚） |
+| 6 | [slides/06.md](slides/06.md) | [pdf/06.pdf](pdf/06.pdf) | 作成済み（全33枚、うち補足1枚） |
+| 7 | [slides/07.md](slides/07.md) | [pdf/07.pdf](pdf/07.pdf) | 作成済み（全39枚、うち補足3枚） |
+| 8 | [slides/08.md](slides/08.md) | [pdf/08.pdf](pdf/08.pdf) | 作成済み（全33枚、うち補足1枚） |
+| 9 | [slides/09.md](slides/09.md) | [pdf/09.pdf](pdf/09.pdf) | 作成済み（全39枚、うち補足2枚） |
+| 10 | [slides/10.md](slides/10.md) | [pdf/10.pdf](pdf/10.pdf) | 作成済み（全34枚、うち補足1枚） |
+| 11 | [slides/11.md](slides/11.md) | [pdf/11.pdf](pdf/11.pdf) | 作成済み（全35枚、うち補足1枚） |
+| 12 | [slides/12.md](slides/12.md) | [pdf/12.pdf](pdf/12.pdf) | 作成済み（全36枚、うち補足1枚） |
+| 13 | [slides/13.md](slides/13.md) | [pdf/13.pdf](pdf/13.pdf) | 作成済み（全38枚、うち補足4枚） |
 
 ### 表示のしかた
 
